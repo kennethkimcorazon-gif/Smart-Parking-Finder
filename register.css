@@ -1,0 +1,123 @@
+/* REGISTER & LOGIN SHARED DESIGN */
+
+.login-body{
+    background: linear-gradient(135deg, #2563eb, #1e3a8a);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card{
+    background: #fff;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.login-logo i{
+    font-size: 60px;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.login-logo h1{
+    font-size: 28px;
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+.login-card h2{
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.login-card p{
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.input-box{
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    padding: 0 15px;
+    background: #f8fafc;
+}
+
+.input-box i{
+    color: #2563eb;
+    font-size: 18px;
+}
+
+.input-box input{
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 15px 10px;
+    font-size: 15px;
+}
+
+.login-btn{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover{
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.register-link{
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.register-link a{
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover{
+    text-decoration: underline;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px){
+
+    .login-card{
+        padding: 30px 20px;
+    }
+
+    .login-logo h1{
+        font-size: 22px;
+    }
+
+    .login-card h2{
+        font-size: 20px;
+    }
+}

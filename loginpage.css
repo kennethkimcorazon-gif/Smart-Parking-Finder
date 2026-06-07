@@ -1,0 +1,92 @@
+/* LOGIN PAGE */
+
+.login-body{
+    background: linear-gradient(135deg,#2563eb,#1e3a8a);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    padding:20px;
+}
+
+.login-card{
+    background:white;
+    width:400px;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    text-align:center;
+}
+
+.login-logo i{
+    font-size:60px;
+    color:#2563eb;
+}
+
+.login-logo h1{
+    color:#2563eb;
+    margin-top:10px;
+    font-size:28px;
+}
+
+.login-card h2{
+    margin-top:20px;
+    color:#1e3a8a;
+}
+
+.login-card p{
+    color:#666;
+    margin:10px 0 25px;
+}
+
+.input-box{
+    display:flex;
+    align-items:center;
+    border:1px solid #ddd;
+    border-radius:10px;
+    margin-bottom:15px;
+    padding:0 15px;
+}
+
+.input-box i{
+    color:#2563eb;
+}
+
+.input-box input{
+    width:100%;
+    border:none;
+    outline:none;
+    padding:15px;
+}
+
+.login-btn{
+    width:100%;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    background:#1d4ed8;
+}
+
+.register-link{
+    margin-top:20px;
+}
+
+.register-link a{
+    color:#2563eb;
+    text-decoration:none;
+    font-weight:bold;
+}
